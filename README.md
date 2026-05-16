@@ -14,14 +14,22 @@ Jupyter Notebook (VS Code)
 
 
 Steps Performed
+
 Loaded customer dataset using Pandas
+
 Selected important features:
-Annual Income
+
+Annual Income,
 Spending Score
+
 Applied K-Means clustering (K = 3)
+
 Assigned cluster labels to each customer
+
 Visualized customer segments using scatter plot
+
 Calculated cluster averages for insights
+
 Output
 
 The model grouped customers into 3 segments:
